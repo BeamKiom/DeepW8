@@ -1,0 +1,10 @@
+path: C:\Users\HP\Desktop\Deep\เรียนในห้อง\W9\OneDrive_1_14-12-2569\dataset
+train: train\images
+val: valid\images
+test: test\images
+nc: 4
+names:
+  0: Arduino_Nano
+  1: ESP8266
+  2: Heltec_ESP32_LoRa
+  3: Raspberry_Pi_3
